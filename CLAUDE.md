@@ -38,3 +38,12 @@ Emojis mais usados:
 | :lock: 🔒 | security | segurança |
 
 Exemplo: `:sparkles: feat(spectrum): adicionar cálculo do periodograma`
+
+## Código
+O código será apresentado e explicado ao vivo pelo grupo. Prioridade máxima: simples e legível por um estudante.
+- Python direto, de cima para baixo: sem classes, sem funções genéricas/abstratas, sem truques (list comprehensions aninhadas, lambdas, one-liners densos).
+- Uma célula = uma ideia. Antes de cada célula de código, uma célula markdown curta explicando o que ela faz e por quê.
+- Nomes de variáveis em português e descritivos (`taxa_amostragem`, `espectro`), seguindo a notação da ementa (`fs`, `N`, `T`, `df`) quando ela existir.
+- Comentários curtos no "porquê", em português.
+- Parâmetros que o professor pode pedir para mudar ao vivo ficam em variáveis no topo da etapa.
+- Só NumPy, SciPy, Matplotlib e pandas, com as funções que a ementa cita.
