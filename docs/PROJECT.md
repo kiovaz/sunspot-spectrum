@@ -24,9 +24,19 @@ output/     figuras geradas (ignorado pelo git)
 
 ## Dados
 - Arquivo: [`data/sunspots_monthly.csv`](../data/sunspots_monthly.csv) (fonte: [SILSO / Royal Observatory of Belgium](https://www.sidc.be/SILSO/datafiles))
-- Separador `;`, sem cabeçalho. Colunas:
-  1. ano · 2. mês · 3. data fracionária · 4. média mensal de manchas · 5. desvio padrão · 6. nº de observações · 7. indicador provisório (0) / definitivo (1)
-- Valores `-1` = dado ausente.
+- Separador `;`, sem cabeçalho. Valores `-1` = dado ausente.
+
+| # | Nome no código | Descrição | Unidade | Exemplo |
+|---|---|---|---|---|
+| 1 | `ano` | Ano da medida | ano | 1749 |
+| 2 | `mes` | Mês da medida | 1–12 | 1 |
+| 3 | `data` | Data fracionária (meio do mês): ano + fração | ano | 1749.042 |
+| 4 | `manchas` | **Sinal analisado:** número médio mensal de manchas solares | manchas (adimensional) | 96.7 |
+| 5 | `desvio` | Desvio padrão das medidas diárias do mês | manchas | -1.0 (ausente nos anos antigos) |
+| 6 | `n_obs` | Número de observações usadas no mês | contagem | -1 (ausente nos anos antigos) |
+| 7 | `definitivo` | 1 = valor definitivo; 0 = provisório (pode ser revisado) | 0/1 | 1 |
+
+Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 - Amostragem mensal: fs = 12 amostras/ano.
 
 ## Convenções
