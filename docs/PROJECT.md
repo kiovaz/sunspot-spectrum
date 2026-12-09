@@ -49,22 +49,46 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 - **Uso de IA:** permitido no código; registrar ferramenta e partes na seção "Uso de IA" do relatório.
 
 ## Entregáveis
-- [ ] Notebook que roda do início ao fim (com os dados)
+- [x] Notebook que roda do início ao fim, com os dados (`notebook/ciclo_solar.ipynb`, figuras em `output/`)
 - [ ] Relatório técnico em PDF, 6–10 páginas, referências ABNT, seção "Uso de IA"
 - [ ] Apresentação de 12 min + arguição (código executado ao vivo; todos falam)
-- [ ] Envio no Google Classroom: pasta compactada com o nome do tema
+- [ ] Envio no Google Classroom: pasta compactada com o nome do tema (notebook + dados + relatório)
 
 ## Roadmap
-- [ ] Carregar e limpar os dados
-- [ ] Plotar a série temporal
-- [ ] Calcular o espectro (FFT / periodograma)
-- [ ] Identificar o pico do ciclo solar e periodicidades secundárias
-- [ ] Documentar os resultados
+Etapas do notebook (no notebook aparecem como "Etapa 1" a "Etapa 9"; entre parênteses, o item da ementa):
+- [x] Etapa 1 (4.1) — Validação com sinais conhecidos: SFTD × FFT e espectro de 50/120 Hz (Figura 1)
+- [x] Etapa 2 (4.2) — Dados: fs, N, T, Nyquist, Δf e gráfico da série (Figura 2)
+- [x] Etapa 3 (4.3) — Espectro das manchas e tabela de picos: ciclo em ≈ 11,1 anos (Figuras 3 e 4)
+- [x] Etapa 4 (4.4) — Vazamento e janela de Hann; resolução com registro de 50 anos (Figuras 5 e 6)
+- [x] Etapa 5 (4.5) — Espectro de duas épocas, no lugar do espectrograma (Figura 7)
+- [x] Etapa 6 (4.6) — Justificativa de fs e aliasing com e sem `decimate` (Figura 8)
+- [x] Etapa 7 (4.7) — Filtro passa-baixas: IIR Chebyshev I ordem 4 e FIR Kaiser 63 coef.; módulo, fase e polos (Figuras 9 a 11)
+- [x] Etapa 8 (4.8) — Filtro aplicado nos dois sentidos; atenuação medida ≈ 85 dB (Figuras 12 e 13)
+- [x] Etapa 9 (4.9) — Resposta: 11,1 anos, faixa de 10,9 a 11,3 anos; publicado (~11) dentro da faixa
+- [ ] Relatório em PDF
+- [ ] Slides da apresentação (pasta `slides/`)
+- [ ] Ensaio da apresentação com o código ao vivo
+- [ ] Entrega no Classroom
 
 ## Pendências
-- Revisar o roadmap para seguir as etapas 4.1–4.9 da ementa
-- Adicionar os integrantes do grupo como colaboradores no GitHub
-- Definir proteção da `master` (exigir PR)
+**Relatório**
+- Escrever o relatório (6–10 páginas) com: capa (título, tema, nomes completos), introdução (sinal e pergunta), dados e parâmetros de aquisição, resultados das etapas 4.1 a 4.9 com figuras numeradas e legendadas, conclusão (resposta e limitações) e referências em ABNT. A interpretação e o texto são do grupo (ementa, seção 7).
+- Escrever a seção "Uso de IA": ferramenta usada e em quais partes (ver "Notas para o relatório" abaixo).
+- Achar e citar as fontes listadas em "Notas para o relatório": ciclo de Gleissberg, Schwabe/Wolf, Mínimo de Dalton, período publicado (~11 anos) e a referência do SILSO.
+- As figuras do relatório saem de `output/`, geradas pelo notebook (rodar "Run All" antes).
+
+**Apresentação**
+- Montar os slides (12 min, eixos e unidades legíveis, divisão da fala entre todos).
+- Ensaiar a execução ao vivo e as alterações que o professor pode pedir: duração do registro, janela, taxa de amostragem (`M` da Etapa 6) e frequências de corte do filtro (`f_passagem`, `f_rejeicao` da Etapa 7).
+- Cada integrante deve conseguir explicar qualquer trecho do código e um conceito do projeto (arguição individual).
+
+**Entrega**
+- Compactar notebook, dados e relatório numa pasta com o nome do tema e enviar no Classroom (um integrante).
+
+**Repositório**
+- Adicionar os integrantes do grupo como colaboradores no GitHub.
+- Definir proteção da `master` (exigir PR).
+- Fazer o merge da `develop` na `master` quando o grupo considerar a versão final.
 
 ## Notas para o relatório
 
@@ -93,3 +117,7 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 | 2026-12-08 | Commits no padrão iuricode, validados por hook versionado |
 | 2026-12-08 | Fluxo `develop` → `master`; sem `main` |
 | 2026-12-08 | PDFs da disciplina versionados em `docs/` para o grupo |
+| 2026-12-09 | Notebook reescrito com narrativa (ideia → esperado → código → "O que vimos") e etapas nomeadas "Etapa 1" a "Etapa 9" |
+| 2026-12-09 | Só técnicas do material de apoio e só o que a ementa pede em cada etapa |
+| 2026-12-09 | Unidades em ciclos/ano; incerteza do período = ±Δf/2 |
+| 2026-12-09 | Filtro aplicado: IIR Chebyshev I (ordem 4), nos dois sentidos (`sosfiltfilt`) |

@@ -25,4 +25,4 @@ jupyter notebook notebook/
 Branch `feature/<nome>` a partir da `develop`; commits no padrão `:emoji: tipo(escopo): descrição`. Detalhes no [guia](docs/PROJECT.md).
 
 ## Status
-Etapas 1 e 2 prontas (validação do espectro e descrição dos dados); etapas 3 a 9 em andamento. Veja o roadmap no [guia](docs/PROJECT.md).
+Notebook completo: as 9 etapas da ementa estão prontas e o notebook roda do início ao fim, salvando as 13 figuras em `output/`. **Resultado:** o ciclo solar tem cerca de **11,1 anos** (entre 10,9 e 11,3 anos). Faltam o relatório, a apresentação e a entrega; veja as pendências no [guia](docs/PROJECT.md).
