@@ -66,6 +66,23 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 - Adicionar os integrantes do grupo como colaboradores no GitHub
 - Definir proteção da `master` (exigir PR)
 
+## Notas para o relatório
+
+### Pico de ~93 anos: ciclo de Gleissberg (Etapa 3)
+- **O que é:** o ciclo de 11 anos não se repete sempre igual: há ciclos fortes (muitas manchas no pico) e fracos. A **força** dos ciclos de 11 anos também sobe e desce, num ritmo mais lento, de cerca de 80 a 100 anos. Esse ritmo foi notado pelo astrônomo alemão Wolfgang Gleissberg (meados do século XX) e leva o nome dele.
+- **No nosso espectro:** é o pico de **92,6 anos** (amplitude ≈ 24 manchas). Na Figura 2 dá para ver a olho nu: ciclos fracos por volta de 1800–1830 e de 1900, fortes por volta de 1780 e de 1950–1990.
+- **Por que é "possível", e não certo:** 278 anos de dados contêm só ~3 repetições de um ciclo de 90 anos. Nessa região do espectro cada ponto corresponde a um período muito diferente (o vizinho de 92,6 anos já é ~70 anos), então a estimativa é imprecisa. Na literatura o valor também varia bastante.
+- **Como escrever:** "o pico de ~93 anos é compatível com o ciclo de Gleissberg, uma modulação de longo prazo da amplitude dos ciclos solares; com apenas ~3 repetições no registro, a estimativa é imprecisa".
+- **Pendente:** achar uma fonte para citar em ABNT (procurar artigo de revisão sobre o ciclo de Gleissberg em *Solar Physics* ou *Living Reviews in Solar Physics*).
+
+### Outros fatos a confirmar com fonte antes de citar
+- Schwabe (1843) estimou o ciclo em ~10 anos; o valor de ~11 anos veio depois, com Rudolf Wolf.
+- Mínimo de Dalton: por volta de 1790–1830 (as datas variam entre as fontes).
+- Referência dos dados: SILSO, Royal Observatory of Belgium, série mensal. Acesso em: 8 dez. 2026.
+
+### Uso de IA (seção obrigatória do relatório)
+- Registrar qual ferramenta foi usada e em quais partes (até agora: estrutura do repositório, código e textos do notebook). A interpretação dos resultados e o texto do relatório devem ser do grupo.
+
 ## Decisões
 | Data | Decisão |
 |------|---------|
