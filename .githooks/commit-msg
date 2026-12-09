@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Valida o padrão de commits (https://github.com/iuricode/padroes-de-commits)
+msg=$(head -n1 "$1")
+
+# mensagens geradas pelo git passam direto
+echo "$msg" | grep -qE '^(Merge|Revert "|fixup!|squash!)' && exit 0
+
+types='feat|fix|docs|test|build|perf|style|refactor|chore|ci|raw|cleanup|remove|init|revert|security'
+# emoji opcional: :shortcode: ou o caractere em si (qualquer token que não comece com letra minúscula)
+regex="^((:[a-z0-9_+-]+:|[^a-z[:space:]][^[:space:]]*) )?($types)(\([^)]+\))?!?: .+"
+
+if ! echo "$msg" | grep -qE "$regex"; then
+  echo "Commit rejeitado: fora do padrão."
+  echo "  Formato: :emoji: tipo(escopo): descrição"
+  echo "  Tipos:   ${types//|/, }"
+  echo "  Exemplo: :sparkles: feat(spectrum): adicionar periodograma"
+  exit 1
+fi
