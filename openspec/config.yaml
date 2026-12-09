@@ -28,6 +28,15 @@ context: |
   (≥ 30 dB de atenuação para períodos < 2 anos; resposta em dB/fase; polos do IIR),
   4.8 sinal e espectro antes/depois do filtro, 4.9 resposta à pergunta com incerteza Δf.
 
+  Decisões de unidade e cálculo:
+  - fs = 12 amostras/ano; eixo de frequência em ciclos/ano; período = 1/f, em anos.
+  - Nos dados reais, subtrair a média antes da FFT (x - x.mean()) e dizer isso no notebook.
+  - Amplitude unilateral como no slide 28 do material: A = |X|/N, A[1:] *= 2 e, se N for
+    par, A[-1] /= 2. Com janela, dividir pela soma da janela (slide 29).
+
+  Estilo de código: seguir as funções e o formato dos blocos da parte 05 ("Em Python")
+  de docs/material_de_apoio.pdf — é o código que o professor ensinou e espera ver.
+
   Regras: o código deve ser simples e explicável — cada integrante precisa explicar
   qualquer trecho na arguição, e o professor pede alterações ao vivo (janela,
   duração, fs, corte), então parâmetros ficam em variáveis no topo de cada etapa.
@@ -35,5 +44,9 @@ context: |
   relatório; interpretação e texto do relatório são do grupo.
 
 rules:
+  design:
+    - Escolher sempre a solução mais simples e didática; o código será explicado ao vivo por estudantes
+  specs:
+    - Requisitos devem ser verificáveis olhando o notebook (figura, tabela ou valor impresso)
   tasks:
     - Uma tarefa por etapa da ementa (4.1 a 4.9), na ordem
