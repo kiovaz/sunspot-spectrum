@@ -1,0 +1,39 @@
+schema: spec-driven
+
+context: |
+  Language: pt-BR
+  All artifacts must be written in pt-BR.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  Projeto: trabalho em grupo de Sinais e Sistemas (CESUPA 2026.2), Projeto 2 —
+  "Análise espectral e filtragem de sinais", Tema G: Ciclo solar.
+  Ementa completa: docs/ementa_projeto.pdf. Guia: docs/PROJECT.md.
+
+  Pergunta a responder: qual o período do ciclo de atividade solar, em anos, e com
+  que resolução o espectro permite estimá-lo? Comparar com o período publicado (~11 anos).
+
+  Dados: data/sunspots_monthly.csv (SILSO). CSV com ";", sem cabeçalho. Colunas:
+  ano, mês, data fracionária, média mensal de manchas, desvio padrão, nº de
+  observações, provisório(0)/definitivo(1). -1 = ausente. fs = 12 amostras/ano.
+
+  Stack: Python 3 com apenas NumPy, SciPy, Matplotlib e pandas (requirements.txt).
+  Entrega: um notebook ou script que roda do início ao fim sem erro e gera todas
+  as figuras do relatório; figuras com eixos e unidades.
+
+  Etapas obrigatórias, nesta ordem no código: 4.1 validação com sinais conhecidos
+  (SFTD x FFT; senoides 50/120 Hz), 4.2 descrição do sinal (fs, N, T, Nyquist, Δf),
+  4.3 espectro de amplitude + tabela de picos, 4.4 vazamento (Hann) e resolução,
+  4.5 espectro de duas décadas diferentes (substitui o espectrograma),
+  4.6 aliasing com e sem antialiasing (decimate), 4.7 filtro passa-baixas IIR e FIR
+  (≥ 30 dB de atenuação para períodos < 2 anos; resposta em dB/fase; polos do IIR),
+  4.8 sinal e espectro antes/depois do filtro, 4.9 resposta à pergunta com incerteza Δf.
+
+  Regras: o código deve ser simples e explicável — cada integrante precisa explicar
+  qualquer trecho na arguição, e o professor pede alterações ao vivo (janela,
+  duração, fs, corte), então parâmetros ficam em variáveis no topo de cada etapa.
+  Uso de IA é permitido no código, mas deve ser registrado na seção "Uso de IA" do
+  relatório; interpretação e texto do relatório são do grupo.
+
+rules:
+  tasks:
+    - Uma tarefa por etapa da ementa (4.1 a 4.9), na ordem
