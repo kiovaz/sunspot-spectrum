@@ -1,0 +1,40 @@
+# CLAUDE.md
+
+## Fontes da verdade
+Consulte antes de decidir qualquer coisa; nada fora delas define requisitos.
+1. `docs/` — ementa (`ementa_projeto.pdf`) e material de apoio do professor. Em conflito, a ementa prevalece.
+2. `openspec/` — specs (`specs/`) e mudanças em andamento (`changes/`). Toda funcionalidade nova passa por uma proposta OpenSpec.
+3. `docs/PROJECT.md` — guia do projeto: convenções, roadmap e decisões. Registre novas decisões na tabela.
+
+Se encontrar divergência entre elas, aponte e pergunte em vez de escolher sozinho.
+
+## Commits
+Seguir https://github.com/iuricode/padroes-de-commits
+
+O hook `.githooks/commit-msg` rejeita commits fora do padrão (ativar com `git config core.hooksPath .githooks`). Se um commit for rejeitado, corrija a mensagem; nunca use `--no-verify`.
+
+Formato: `:emoji: tipo(escopo opcional): descrição` — descrição curta, em português, no imperativo.
+
+Tipos: `feat`, `fix`, `docs`, `test`, `build`, `perf`, `style`, `refactor`, `chore`, `ci`, `raw`, `cleanup`, `remove`, `init`, `revert`, `security`. Use `!` para breaking change (`feat(api)!: ...`).
+
+Emojis mais usados:
+| Emoji | Tipo | Uso |
+|---|---|---|
+| :tada: 🎉 | init | commit inicial |
+| :sparkles: ✨ | feat | nova funcionalidade |
+| :bug: 🐛 | fix | correção de bug |
+| :books: 📚 | docs | documentação |
+| :bulb: 💡 | docs | comentários |
+| :test_tube: 🧪 | test | testes |
+| :heavy_plus_sign: ➕ / :heavy_minus_sign: ➖ | build | adicionar / remover dependência |
+| :zap: ⚡ | perf | performance |
+| :recycle: ♻️ | refactor | refatoração |
+| :wrench: 🔧 | chore | configuração |
+| :see_no_evil: 🙈 | chore | .gitignore |
+| :truck: 🚚 | chore | mover/renomear |
+| :card_file_box: 🗃️ | raw | dados |
+| :broom: 🧹 | cleanup | limpeza de código |
+| :wastebasket: 🗑️ | remove | remover arquivo |
+| :lock: 🔒 | security | segurança |
+
+Exemplo: `:sparkles: feat(spectrum): adicionar cálculo do periodograma`
