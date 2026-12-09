@@ -46,5 +46,5 @@ O código será apresentado e explicado ao vivo pelo grupo. Prioridade máxima: 
 - Nomes de variáveis em português e descritivos (`taxa_amostragem`, `espectro`), seguindo a notação da ementa (`fs`, `N`, `T`, `df`) quando ela existir.
 - Comentários curtos no "porquê", em português.
 - Parâmetros que o professor pode pedir para mudar ao vivo ficam em variáveis no topo da etapa.
-- Só NumPy, SciPy, Matplotlib e pandas, com as funções que a ementa cita.
+- Só NumPy, SciPy, Matplotlib e pandas, e só técnicas, funções e fórmulas que aparecem na ementa ou no material de apoio. Nada além disso, mesmo que seja "uma conta simples".
 - No notebook, as etapas 4.1–4.9 da ementa aparecem como "Etapa 1" a "Etapa 9" (subitens a/b como "Parte A/B"), com títulos descritivos; nada de "4.x" em títulos de seção ou de gráfico.
