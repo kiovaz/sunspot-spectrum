@@ -47,3 +47,4 @@ O código será apresentado e explicado ao vivo pelo grupo. Prioridade máxima: 
 - Comentários curtos no "porquê", em português.
 - Parâmetros que o professor pode pedir para mudar ao vivo ficam em variáveis no topo da etapa.
 - Só NumPy, SciPy, Matplotlib e pandas, com as funções que a ementa cita.
+- No notebook, as etapas 4.1–4.9 da ementa aparecem como "Etapa 1" a "Etapa 9" (subitens a/b como "Parte A/B"), com títulos descritivos; nada de "4.x" em títulos de seção ou de gráfico.

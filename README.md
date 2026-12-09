@@ -4,6 +4,8 @@ Análise espectral e filtragem da série mensal de manchas solares (SILSO, desde
 Projeto 2 de Sinais e Sistemas (CESUPA 2026.2), Tema G.
 
 ## Setup
+Requer **Python 3.14** (as versões fixas no `requirements.txt` não instalam em Python antigo).
+
 ```bash
 git clone https://github.com/kiovaz/sunspot-spectrum && cd sunspot-spectrum
 python -m venv .venv
@@ -23,4 +25,4 @@ jupyter notebook notebook/
 Branch `feature/<nome>` a partir da `develop`; commits no padrão `:emoji: tipo(escopo): descrição`. Detalhes no [guia](docs/PROJECT.md).
 
 ## Status
-Estrutura inicial pronta; análise ainda não iniciada. Veja o roadmap no [guia](docs/PROJECT.md).
+Etapas 1 e 2 prontas (validação do espectro e descrição dos dados); etapas 3 a 9 em andamento. Veja o roadmap no [guia](docs/PROJECT.md).

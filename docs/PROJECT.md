@@ -19,11 +19,11 @@ docs/       ementa, material de apoio e este guia
 notebook/   notebook da entrega (.ipynb)
 openspec/   specs e propostas de mudança (OpenSpec)
 .githooks/  hook que valida as mensagens de commit
-output/     figuras geradas (ignorado pelo git)
+output/     figuras salvas pelo notebook para o relatório (ignorado pelo git)
 ```
 
 ## Dados
-- Arquivo: [`data/sunspots_monthly.csv`](../data/sunspots_monthly.csv) (fonte: [SILSO / Royal Observatory of Belgium](https://www.sidc.be/SILSO/datafiles))
+- Arquivo: [`data/sunspots_monthly.csv`](../data/sunspots_monthly.csv) (fonte: [SILSO / Royal Observatory of Belgium](https://www.sidc.be/SILSO/datafiles)), baixado em 08/12/2026, série de jan/1749 a nov/2026 (os 5 últimos meses são provisórios)
 - Separador `;`, sem cabeçalho. Valores `-1` = dado ausente.
 
 | # | Nome no código | Descrição | Unidade | Exemplo |
@@ -40,7 +40,7 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 - Amostragem mensal: fs = 12 amostras/ano.
 
 ## Convenções
-- **Código:** um único notebook em `notebook/`, Python 3.14 em `.venv/`, apenas NumPy, SciPy, Matplotlib e pandas ([requirements.txt](../requirements.txt)). Precisa rodar do início ao fim sem erro e gerar todas as figuras.
+- **Código:** um único notebook em `notebook/`, Python 3.14 em `.venv/`, apenas NumPy, SciPy, Matplotlib e pandas, com versões fixas em [requirements.txt](../requirements.txt). Precisa rodar do início ao fim sem erro e gerar todas as figuras.
 - **Explicável:** cada integrante deve explicar qualquer trecho na arguição, e o professor pede alterações ao vivo. Código simples, parâmetros em variáveis no topo de cada etapa.
 - **Etapas:** seguir 4.1 a 4.9 da ementa, nesta ordem, no notebook e no relatório.
 - **Branches:** `feature/<nome>` → `develop` (padrão) → `master` (versão final). Não existe `main`.
@@ -63,7 +63,6 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 
 ## Pendências
 - Revisar o roadmap para seguir as etapas 4.1–4.9 da ementa
-- Fixar versões no `requirements.txt` (`pip freeze`) depois de instalar
 - Adicionar os integrantes do grupo como colaboradores no GitHub
 - Definir proteção da `master` (exigir PR)
 
