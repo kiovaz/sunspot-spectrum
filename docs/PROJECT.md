@@ -11,7 +11,7 @@ Analisar a série mensal de manchas solares (SILSO, 1749–presente) no domínio
 
 ## Convenções
 - Python 3, ambiente em `../.venv`
-- Branches: `main` (estável), `develop` (trabalho), features em `feature/<nome>`
+- Branches: `develop` (padrão, integração do trabalho) → `master` (versão final/estável); features em `feature/<nome>` saindo da `develop`
 - Gráficos e saídas geradas vão para `output/` (ignorado pelo git)
 
 ## Roadmap
