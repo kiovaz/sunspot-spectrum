@@ -1,5 +1,5 @@
-numpy
-scipy
-matplotlib
-pandas
-jupyter
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+pandas==3.1.2
+jupyter==1.1.1
