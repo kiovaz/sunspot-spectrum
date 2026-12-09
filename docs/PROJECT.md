@@ -79,6 +79,7 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 - Schwabe (1843) estimou o ciclo em ~10 anos; o valor de ~11 anos veio depois, com Rudolf Wolf.
 - Mínimo de Dalton: por volta de 1790–1830 (as datas variam entre as fontes).
 - Referência dos dados: SILSO, Royal Observatory of Belgium, série mensal. Acesso em: 8 dez. 2026.
+- Período publicado do ciclo solar (~11 anos), usado na Etapa 9 como referência: achar a fonte para citar (por exemplo, a página do SILSO ou um artigo de revisão sobre o ciclo solar).
 
 ### Uso de IA (seção obrigatória do relatório)
 - Registrar qual ferramenta foi usada e em quais partes (até agora: estrutura do repositório, código e textos do notebook). A interpretação dos resultados e o texto do relatório devem ser do grupo.
