@@ -15,7 +15,7 @@ Filtro pedido: passa-baixas que suaviza a série mensal e mantém o ciclo de ~11
 ## Estrutura
 ```
 data/       dados de entrada (CSV do SILSO)
-docs/       ementa, material de apoio e este guia
+docs/       ementa, material de apoio, este guia e o relatório (Relatorio_Ciclo_Solar.pdf)
 notebook/   notebook da entrega (.ipynb)
 openspec/   specs e propostas de mudança (OpenSpec)
 .githooks/  hook que valida as mensagens de commit
@@ -40,7 +40,7 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 - Amostragem mensal: fs = 12 amostras/ano.
 
 ## Convenções
-- **Código:** um único notebook em `notebook/`, Python 3.14 em `.venv/`, apenas NumPy, SciPy, Matplotlib e pandas, com versões fixas em [requirements.txt](../requirements.txt). Precisa rodar do início ao fim sem erro e gerar todas as figuras.
+- **Código:** um único notebook em `notebook/`, Python 3.10 ou mais recente em `.venv/`, apenas NumPy, SciPy, Matplotlib e pandas, com versões mínimas em [requirements.txt](../requirements.txt). Precisa rodar do início ao fim sem erro e gerar todas as figuras.
 - **Explicável:** cada integrante deve explicar qualquer trecho na arguição, e o professor pede alterações ao vivo. Código simples, parâmetros em variáveis no topo de cada etapa.
 - **Etapas:** seguir 4.1 a 4.9 da ementa, nesta ordem, no notebook e no relatório.
 - **Branches:** `feature/<nome>` → `develop` (padrão) → `master` (versão final). Não existe `main`.
@@ -50,7 +50,7 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 
 ## Entregáveis
 - [x] Notebook que roda do início ao fim, com os dados (`notebook/ciclo_solar.ipynb`, figuras em `output/`)
-- [ ] Relatório técnico em PDF, 6–10 páginas, referências ABNT, seção "Uso de IA"
+- [x] Relatório técnico em PDF, 6–10 páginas, referências ABNT, seção "Uso de IA" ([Relatorio_Ciclo_Solar.pdf](Relatorio_Ciclo_Solar.pdf))
 - [ ] Apresentação de 12 min + arguição (código executado ao vivo; todos falam)
 - [ ] Envio no Google Classroom: pasta compactada com o nome do tema (notebook + dados + relatório)
 
@@ -58,24 +58,20 @@ Só as colunas `data` (tempo) e `manchas` (sinal) entram na análise.
 Etapas do notebook (no notebook aparecem como "Etapa 1" a "Etapa 9"; entre parênteses, o item da ementa):
 - [x] Etapa 1 (4.1) — Validação com sinais conhecidos: SFTD × FFT e espectro de 50/120 Hz (Figura 1)
 - [x] Etapa 2 (4.2) — Dados: fs, N, T, Nyquist, Δf e gráfico da série (Figura 2)
-- [x] Etapa 3 (4.3) — Espectro das manchas e tabela de picos: ciclo em ≈ 11,1 anos (Figuras 3 e 4)
-- [x] Etapa 4 (4.4) — Vazamento e janela de Hann; resolução com registro de 50 anos (Figuras 5 e 6)
-- [x] Etapa 5 (4.5) — Espectro de duas épocas, no lugar do espectrograma (Figura 7)
-- [x] Etapa 6 (4.6) — Justificativa de fs e aliasing com e sem `decimate` (Figura 8)
-- [x] Etapa 7 (4.7) — Filtro passa-baixas: IIR Chebyshev I ordem 4 e FIR Kaiser 63 coef.; módulo, fase e polos (Figuras 9 a 11)
-- [x] Etapa 8 (4.8) — Filtro aplicado nos dois sentidos; atenuação medida ≈ 85 dB (Figuras 12 e 13)
+- [x] Etapa 3 (4.3) — Espectro das manchas e tabela de picos: ciclo em ≈ 11,1 anos (Figura 3)
+- [x] Etapa 4 (4.4) — Vazamento e janela de Hann; resolução com registro de 50 anos (Figura 4)
+- [x] Etapa 5 (4.5) — Espectro de duas épocas, no lugar do espectrograma (Figura 5)
+- [x] Etapa 6 (4.6) — Justificativa de fs e aliasing com e sem `decimate` (Figura 6)
+- [x] Etapa 7 (4.7) — Filtro passa-baixas: IIR Chebyshev I ordem 4 e FIR Kaiser 63 coef.; módulo, fase e polos (Figura 7)
+- [x] Etapa 8 (4.8) — Filtro aplicado nos dois sentidos; atenuação medida ≈ 85 dB (Figura 8)
 - [x] Etapa 9 (4.9) — Resposta: 11,1 anos, faixa de 10,9 a 11,3 anos; publicado (~11) dentro da faixa
-- [ ] Relatório em PDF
+- [x] Relatório em PDF (10 páginas, figuras 1 a 8 do notebook)
 - [ ] Slides da apresentação (pasta `slides/`)
 - [ ] Ensaio da apresentação com o código ao vivo
 - [ ] Entrega no Classroom
 
 ## Pendências
-**Relatório**
-- Escrever o relatório (6–10 páginas) com: capa (título, tema, nomes completos), introdução (sinal e pergunta), dados e parâmetros de aquisição, resultados das etapas 4.1 a 4.9 com figuras numeradas e legendadas, conclusão (resposta e limitações) e referências em ABNT. A interpretação e o texto são do grupo (ementa, seção 7).
-- Escrever a seção "Uso de IA": ferramenta usada e em quais partes (ver "Notas para o relatório" abaixo).
-- Achar e citar as fontes listadas em "Notas para o relatório": ciclo de Gleissberg, Schwabe/Wolf, Mínimo de Dalton, período publicado (~11 anos) e a referência do SILSO.
-- As figuras do relatório saem de `output/`, geradas pelo notebook (rodar "Run All" antes).
+**Relatório** — concluído ([Relatorio_Ciclo_Solar.pdf](Relatorio_Ciclo_Solar.pdf)). Se o notebook mudar, gerar as figuras de novo ("Run All") e atualizar o relatório.
 
 **Apresentação**
 - Montar os slides (12 min, eixos e unidades legíveis, divisão da fala entre todos).
@@ -97,16 +93,16 @@ Etapas do notebook (no notebook aparecem como "Etapa 1" a "Etapa 9"; entre parê
 - **No nosso espectro:** é o pico de **92,6 anos** (amplitude ≈ 24 manchas). Na Figura 2 dá para ver a olho nu: ciclos fracos por volta de 1800–1830 e de 1900, fortes por volta de 1780 e de 1950–1990.
 - **Por que é "possível", e não certo:** 278 anos de dados contêm só ~3 repetições de um ciclo de 90 anos. Nessa região do espectro cada ponto corresponde a um período muito diferente (o vizinho de 92,6 anos já é ~70 anos), então a estimativa é imprecisa. Na literatura o valor também varia bastante.
 - **Como escrever:** "o pico de ~93 anos é compatível com o ciclo de Gleissberg, uma modulação de longo prazo da amplitude dos ciclos solares; com apenas ~3 repetições no registro, a estimativa é imprecisa".
-- **Pendente:** achar uma fonte para citar em ABNT (procurar artigo de revisão sobre o ciclo de Gleissberg em *Solar Physics* ou *Living Reviews in Solar Physics*).
+- **Fonte:** o relatório menciona o ciclo de Gleissberg sem citação; HATHAWAY (2015), já nas referências, trata do assunto e pode ser citado.
 
-### Outros fatos a confirmar com fonte antes de citar
-- Schwabe (1843) estimou o ciclo em ~10 anos; o valor de ~11 anos veio depois, com Rudolf Wolf.
-- Mínimo de Dalton: por volta de 1790–1830 (as datas variam entre as fontes).
-- Referência dos dados: SILSO, Royal Observatory of Belgium, série mensal. Acesso em: 8 dez. 2026.
-- Período publicado do ciclo solar (~11 anos), usado na Etapa 9 como referência: achar a fonte para citar (por exemplo, a página do SILSO ou um artigo de revisão sobre o ciclo solar).
+### Outros fatos e fontes (situação no relatório)
+- Schwabe (1843) e Rudolf Wolf: não foram citados no relatório (o notebook menciona "ciclo de Schwabe" sem fonte).
+- Mínimo de Dalton (1790–1830): citado com HATHAWAY (2015).
+- Dados: SILSO WORLD DATA CENTER (2026) e CLETTE; LEFÈVRE (2016), citados.
+- Período publicado (~11 anos), usado na Etapa 9: citado com HATHAWAY (2015).
 
 ### Uso de IA (seção obrigatória do relatório)
-- Registrar qual ferramenta foi usada e em quais partes (até agora: estrutura do repositório, código e textos do notebook). A interpretação dos resultados e o texto do relatório devem ser do grupo.
+- Seção 5 do relatório: Claude (Anthropic) no repositório, no código e nos textos do notebook e na redação e formatação do relatório. A ementa (seção 7) diz que a interpretação dos resultados e o texto do relatório são do grupo.
 
 ## Decisões
 | Data | Decisão |
@@ -121,3 +117,5 @@ Etapas do notebook (no notebook aparecem como "Etapa 1" a "Etapa 9"; entre parê
 | 2026-12-09 | Só técnicas do material de apoio e só o que a ementa pede em cada etapa |
 | 2026-12-09 | Unidades em ciclos/ano; incerteza do período = ±Δf/2 |
 | 2026-12-09 | Filtro aplicado: IIR Chebyshev I (ordem 4), nos dois sentidos (`sosfiltfilt`) |
+| 2026-12-09 | Notebook enxuto (47 células, 8 figuras, uma por etapa): função única `espectro_amplitude`; previsão de aliasing pela regra geral do slide 15; nº de coeficientes do IIR na comparação |
+| 2026-12-09 | Relatório técnico concluído (`docs/Relatorio_Ciclo_Solar.pdf`, 10 páginas) |

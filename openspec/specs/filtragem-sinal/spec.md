@@ -36,4 +36,4 @@ O notebook SHALL medir a menor atenuação obtida na faixa de rejeição e SHALL
 
 #### Scenario: Valores medidos
 - **WHEN** a medição é executada
-- **THEN** o notebook imprime a menor atenuação na faixa de rejeição e informa se a atenuação mínima de 30 dB foi atingida
+- **THEN** o notebook imprime a atenuação no pico do ciclo de 11 anos (que deve ser pequena, já que a filtragem nos dois sentidos dobra a variação na passagem), a menor atenuação na faixa de rejeição e se a atenuação mínima de 30 dB foi atingida

@@ -18,7 +18,7 @@ O notebook SHALL reduzir a taxa tomando uma amostra a cada M meses sem filtrar, 
 
 #### Scenario: Previsão antes da medida
 - **WHEN** a Parte B é executada
-- **THEN** o notebook imprime a nova taxa, a nova frequência de Nyquist e a frequência prevista do pico falso (|f − fs_nova|), com o período correspondente em anos, antes de calcular o espectro
+- **THEN** o notebook imprime a nova taxa, a nova frequência de Nyquist e a frequência prevista do pico falso pela regra geral |f₀ − m·fs_nova|, com m inteiro que leva o resultado para a faixa de 0 a fs_nova/2, com o período correspondente em anos, antes de calcular o espectro
 
 #### Scenario: Pico falso confirmado
 - **WHEN** o espectro do sinal reduzido sem filtro é calculado

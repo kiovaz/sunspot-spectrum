@@ -42,7 +42,7 @@ Exemplo: `:sparkles: feat(spectrum): adicionar cálculo do periodograma`
 ## Código
 O código será apresentado e explicado ao vivo pelo grupo. Prioridade máxima: simples e legível por um estudante.
 - Fazer só o que a ementa pede em cada etapa: nada de comparações, figuras ou casos extras, mesmo que didáticos.
-- Python direto, de cima para baixo: sem classes, sem funções genéricas/abstratas, sem truques (list comprehensions aninhadas, lambdas, one-liners densos).
+- Python direto, de cima para baixo: sem classes, sem funções genéricas/abstratas (única exceção: `espectro_amplitude`, explicada na Etapa 1 e usada em todo o notebook), sem truques (list comprehensions aninhadas, lambdas, one-liners densos).
 - Uma célula = uma ideia. Antes de cada célula de código, uma célula markdown curta explicando o que ela faz e por quê.
 - Nomes de variáveis em português e descritivos (`taxa_amostragem`, `espectro`), seguindo a notação da ementa (`fs`, `N`, `T`, `df`) quando ela existir.
 - Comentários curtos no "porquê", em português.
