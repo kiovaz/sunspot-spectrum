@@ -18,11 +18,11 @@ O notebook SHALL traçar o espectro de amplitude unilateral da série sem média
 
 #### Scenario: Espectro completo
 - **WHEN** a figura do espectro completo é exibida
-- **THEN** o eixo horizontal vai de 0 a 6 ciclos/ano, os dois eixos têm rótulo com unidade e a figura é numerada e salva em `output/`
+- **THEN** o painel (a) da Figura 3 vai de 0 a 6 ciclos/ano, os dois eixos têm rótulo com unidade e a figura é salva em `output/`
 
 #### Scenario: Ampliação da baixa frequência
 - **WHEN** a figura ampliada é exibida
-- **THEN** ela mostra só a faixa de baixa frequência (até 0,5 ciclo/ano), onde o pico do ciclo solar fica visível perto de 0,09 ciclo/ano, com rótulos, numeração e arquivo salvo em `output/`
+- **THEN** o painel (b) da Figura 3 mostra só a faixa de baixa frequência (até 0,5 ciclo/ano), onde o pico do ciclo solar fica visível perto de 0,09 ciclo/ano, com rótulos
 
 ### Requirement: Tabela dos picos principais
 O notebook SHALL listar os picos principais do espectro (máximos locais de maior amplitude) numa tabela com frequência em ciclos/ano, período em anos e amplitude em manchas, ordenada da maior para a menor amplitude.

@@ -11,18 +11,18 @@ O notebook SHALL carregar `data/sunspots_monthly.csv` e usar como sinal a coluna
 
 #### Scenario: Série carregada
 - **WHEN** a célula de carga é executada
-- **THEN** o notebook mostra as primeiras linhas da tabela e o número de amostras lidas
+- **THEN** o notebook imprime o número de meses lidos e quantos meses são provisórios
 
 #### Scenario: Dados ausentes
 - **WHEN** a série é carregada
 - **THEN** o notebook informa quantos valores ausentes (-1) existem na coluna do sinal
 
-### Requirement: Dicionário de colunas
-O notebook SHALL apresentar, antes da carga, uma tabela com as 7 colunas do CSV: o nome usado no código, a descrição, a unidade e um exemplo, indicando quais colunas entram na análise (tempo e sinal).
+### Requirement: Descrição das colunas
+O notebook SHALL descrever, antes da carga, as colunas do CSV, indicando as duas que entram na análise (`data` como tempo e `manchas` como sinal) e o que as demais trazem.
 
-#### Scenario: Dicionário visível
-- **WHEN** a seção da etapa 4.2 é lida
-- **THEN** há uma tabela com 7 linhas, uma por coluna, com os mesmos nomes usados na carga do CSV, e as colunas de tempo e de sinal estão destacadas
+#### Scenario: Colunas explicadas
+- **WHEN** a abertura da Etapa 2 é lida
+- **THEN** o texto informa que o CSV não tem cabeçalho e usa `;`, que das sete colunas são usadas `data` e `manchas`, e que valores ausentes valem −1; os nomes usados na carga do CSV são os mesmos do dicionário em `docs/PROJECT.md`
 
 ### Requirement: Parâmetros de amostragem
 O notebook SHALL informar a origem dos dados (SILSO, Observatório Real da Bélgica), fs em amostras por ano, N, a duração T em anos, a frequência de Nyquist e a resolução Δf, ambas em ciclos por ano.
